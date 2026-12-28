@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://mind-ds.github.io/sitemap.xml
