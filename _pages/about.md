@@ -31,6 +31,4 @@ latest_posts:
 [연구 자세히 보기](/research/)
 
 ## Honors & Highlights
-
-- **2026** 소방관 행동 인식 연구, *Applied Soft Computing* 게재
-- **2026** 개인 맞춤형 냉방 시스템 선택 연구, *Indoor Air* 게재
+-
