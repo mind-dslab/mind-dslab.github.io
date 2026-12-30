@@ -15,19 +15,23 @@ latest_posts:
 :root{--global-theme-color:#0e7490;--global-hover-color:#0e7490}
 body{font-family:Pretendard,Roboto,sans-serif}
 .post-header{display:none}
-.mind .hero{padding:80px 44px;border-radius:18px;background:linear-gradient(90deg,rgba(8,20,48,.95),rgba(8,47,73,.65),rgba(13,148,136,.25)),url('/assets/img/hero.png') center/cover,#0b2545}
-.mind .hero h1{margin:0;color:#fff;font-size:4rem;font-weight:800;letter-spacing:.04em}
-.mind .hero .full{margin:0 0 28px;color:#5eead4;font-size:1.2rem;font-weight:600}
-.mind .hero a{display:inline-block;padding:10px 22px;border-radius:99px;background:#5eead4;color:#082f49;font-weight:700}
+.mind .hero{padding:110px 44px;border:1px solid #dbe3ea;border-radius:18px;background:linear-gradient(90deg,rgba(248,250,252,.95),rgba(248,250,252,.7) 40%,rgba(248,250,252,0) 60%),url('/assets/img/hero.png') right center/cover,#f8fafc}
+.mind .hero h1{margin:0;color:#0b2545;font-size:4rem;font-weight:800;letter-spacing:.04em}
+.mind .hero .full{margin:0 0 28px;color:#0e7490;font-size:1.2rem;font-weight:600}
+.mind .hero a{display:inline-block;padding:10px 22px;border-radius:99px;background:#0b2545;color:#fff;font-weight:700}
 .mind .intro{margin:36px 0;font-size:1.1rem;line-height:1.8}
 .mind h2{margin:44px 0 18px;font-size:1.6rem;font-weight:800}
 .mind .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .mind .card{overflow:hidden;border:1px solid var(--global-divider-color);border-top:4px solid #14b8a6;border-radius:14px;background:var(--global-card-bg-color)}
+.mind .pic{aspect-ratio:3/2;background-color:#fff;background-size:contain;background-repeat:no-repeat;background-position:center;border-bottom:1px solid var(--global-divider-color)}
 .mind .body{padding:20px}
 .mind .body h3{margin:0 0 6px;font-size:1.15rem;font-weight:700}
 .mind .body p{margin:0;color:var(--global-theme-color);font-size:.9rem;line-height:1.5}
-.mind .pic{height:150px;background-color:#0b2545;background-size:cover;background-position:center}
-@media(max-width:700px){.mind .grid{grid-template-columns:1fr}.mind .hero{padding:52px 24px}.mind .hero h1{font-size:3rem}}
+@media(max-width:700px){
+.mind .grid{grid-template-columns:1fr}
+.mind .hero{padding:64px 24px;background:linear-gradient(rgba(248,250,252,.75),rgba(248,250,252,.75)),url('/assets/img/hero.png') right center/cover,#f8fafc}
+.mind .hero h1{font-size:3rem}
+}
 </style>
 <div class="mind">
 <div class="hero">
