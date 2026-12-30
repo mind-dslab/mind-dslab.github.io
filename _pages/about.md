@@ -34,7 +34,6 @@ body{font-family:Pretendard,Roboto,sans-serif}
 <div class="hero">
 <h1>MIND Lab</h1>
 <p class="full">Modeling and INterpreting Data</p>
-<p class="copy">예측을 넘어,<br>언제·어디서·왜를 밝힙니다</p>
 <a href="/research/">연구 분야 보기</a>
 </div>
 <p class="intro"><strong>MIND 연구실</strong>은 통계학, 머신러닝, 딥러닝을 결합해 현장에서 이해하고 행동으로 옮길 수 있는 답을 찾습니다.</p>
