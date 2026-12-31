@@ -63,7 +63,7 @@ body{font-family:Pretendard,Roboto,sans-serif}
 <div class="member"><strong>이희수</strong><span>통계데이터사이언스학과 석사과정</span><span>2025.03 ~ 2027.02 (졸업 예정)</span></div>
 <div class="member"><strong>최상진</strong><span>통계데이터사이언스학과 석사과정</span><span>2025.03 ~ 2027.02 (졸업 예정)</span></div>
 </div>
-<h2>학부연구생</h2>
+<h2>학부연구생 <span style="display:inline-block;margin-left:8px;padding:3px 12px;border-radius:99px;background:#0e7490;color:#fff;font-size:.8rem;font-weight:700;vertical-align:middle">현재 활동 중</span></h2>
 <div class="members small">
 <div class="member"><strong>김민서</strong><span>데이터사이언스학과</span></div>
 <div class="member"><strong>박진아</strong><span>통계학과</span></div>
