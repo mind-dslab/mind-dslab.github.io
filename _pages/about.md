@@ -105,7 +105,7 @@ body{font-family:Pretendard,Roboto,sans-serif}
 <div class="award">
 <div class="kind">매거진</div>
 <div class="info"><strong>Featured in ISE Magazine<em>2020</em></strong>
-<span>산업시스템공학 분야 학회 IISE(Institute of Industrial and Systems Engineers)의 공식 매거진에 연구 성과 소개</span></div>
+<span>산업공학 분야 학회 IISE(Institute of Industrial and Systems Engineers)의 공식 매거진에 연구 성과 소개</span></div>
 <button type="button" aria-label="ISE Magazine 사진 크게 보기"><img src="/assets/img/ise.png" alt="ISE Magazine에 소개된 연구 기사" onerror="this.parentNode.hidden=true"></button>
 </div>
 <dialog id="awardBox"><img src="/assets/img/hero.png" alt="확대한 사진"></dialog>
