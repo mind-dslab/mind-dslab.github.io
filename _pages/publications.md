@@ -29,9 +29,14 @@ body{font-family:Pretendard,Roboto,sans-serif}
 {content:"1저자";padding:1px 9px;background:#b45309}
 
 /* 교신저자 */
+#bae2026stam .author em::after,
 #do2026interval .author em::after,
 #lee2026casting .author em::after
 {content:"교신저자";padding:1px 9px;background:#0e7490}
+
+/* 공동 교신저자 */
+#park2026class .author em::after
+{content:"공동 교신저자";padding:1px 9px;background:#0e7490}
 
 /* 1저자이면서 교신저자 */
 #choi2025isotonic .author em::after
