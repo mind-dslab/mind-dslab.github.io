@@ -1,0 +1,87 @@
+<style>
+@import url('https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css');
+#navbar .lab-brand{display:block;padding:4px 0;color:#0b2545;font-family:Pretendard,Roboto,sans-serif;line-height:1.2;text-decoration:none}
+#navbar .lab-brand .name{display:block;font-size:1.45rem;font-weight:800;letter-spacing:.01em}
+#navbar .lab-brand .full{display:block;margin-top:2px;color:#475569;font-size:.76rem;font-weight:500}
+#navbar .lab-brand .full b{color:#b45309;font-weight:800}
+#navbar .nav-link{font-family:Pretendard,Roboto,sans-serif;font-weight:500}
+#navbar .nav-item.active .nav-link{font-weight:700}
+html[data-theme="dark"] #navbar .lab-brand{color:#fff}
+html[data-theme="dark"] #navbar .lab-brand .full{color:#cbd5e1}
+html[data-theme="dark"] #navbar .lab-brand .full b{color:#fbbf24}
+@media(max-width:991px){
+#navbar .lab-brand .full{display:none}
+#navbar .lab-brand .name{font-size:1.25rem}
+}
+</style>
+<header>
+  <nav id="navbar" class="navbar navbar-light navbar-expand-sm {% if site.navbar_fixed %}fixed-top{% else %}sticky-top{% endif %}" role="navigation">
+    <div class="container">
+      <a class="navbar-brand lab-brand" href="{{ '/' | relative_url }}">
+        <span class="name">MIND Lab</span>
+        <span class="full"><b>M</b>odeling and <b>IN</b>terpreting <b>D</b>ata</span>
+      </a>
+      <button
+        class="navbar-toggler collapsed navbar-toggler-main"
+        type="button"
+        data-nav-toggle="navbarNav"
+        aria-controls="navbarNav"
+        aria-expanded="false"
+        aria-label="Toggle navigation"
+      >
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+
+      <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav">
+        <ul class="navbar-nav navbar-menu-list flex-nowrap">
+          {% for p in site.pages %}
+            {% if p.permalink == '/' %}{% assign about_title = p.title %}{% endif %}
+          {% endfor %}
+          <li class="nav-item {% if page.permalink == '/' %}active{% endif %}">
+            <a class="nav-link" href="{{ '/' | relative_url }}">
+              {{- about_title }}
+              {% if page.permalink == '/' %}<span class="sr-only">(current)</span>{% endif %}
+            </a>
+          </li>
+          {% assign sorted_pages = site.pages | sort: 'nav_order' %}
+          {% for p in sorted_pages %}
+            {% if p.nav and p.autogen == null %}
+              <li class="nav-item {% if page.url contains p.url %}active{% endif %}">
+                <a class="nav-link" href="{{ p.url | relative_url }}">
+                  {{- p.title }}
+                  {% if page.url contains p.url %}<span class="sr-only">(current)</span>{% endif %}
+                </a>
+              </li>
+            {% endif %}
+          {% endfor %}
+          {% if site.search_enabled %}
+            <li class="nav-item">
+              <button id="search-toggle" type="button" title="Search" aria-label="Open search">
+                <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span>
+              </button>
+            </li>
+          {% endif %}
+          {% if site.enable_darkmode %}
+            <li class="toggle-container">
+              <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme">
+                <i class="fa-half-sun-moon" id="light-toggle-system"></i>
+                <i class="fa-solid fa-moon" id="light-toggle-dark"></i>
+                <i class="fa-solid fa-sun" id="light-toggle-light"></i>
+              </button>
+            </li>
+          {% endif %}
+        </ul>
+      </div>
+    </div>
+  </nav>
+  {% if site.enable_progressbar %}
+    <progress id="progress" value="0">
+      <div class="progress-container">
+        <span class="progress-bar"></span>
+      </div>
+    </progress>
+  {% endif %}
+</header>
