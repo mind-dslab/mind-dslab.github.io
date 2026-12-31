@@ -53,7 +53,7 @@ body{font-family:Pretendard,Roboto,sans-serif}
 <p class="full"><b>M</b>odeling and <b>IN</b>terpreting <b>D</b>ata</p>
 <a href="/research/">연구 분야 보기</a>
 </div>
-<p class="intro"><strong>MIND 연구실</strong>은 통계학, 머신러닝, 딥러닝을 바탕으로 데이터를 모델링하고 해석하는 데이터사이언스 연구실입니다. 전체 평균에 가려진 집단의 차이를 발견하고, 시간에 따른 변화를 탐지하며, 모델이 내린 예측의 근거를 설명하는 방법론을 연구합니다. 이를 제조 공정, 헬스케어, 건축환경 및 에너지 분야의 실제 문제에 적용하여, 현장에서 이해하고 의사결정에 활용할 수 있는 결과를 만들고자 합니다.</p>
+<p class="intro"><strong>MIND 연구실</strong>은 데이터를 정교하게 모델링하고, 그 결과를 사람이 이해할 수 있는 지식으로 해석하는 데이터사이언스 연구실입니다. 통계학의 엄밀함 위에 머신러닝과 딥러닝을 결합하여, 정확한 예측을 넘어 '왜 그런가'에 답하고자 합니다. 우리는 이론과 현장이 서로를 발전시킨다고 믿습니다. 산업과 사회의 실제 문제에서 연구 질문을 찾고, 신뢰할 수 있는 근거로 더 나은 의사결정을 이끄는 것이 MIND가 데이터를 연구하는 이유입니다.</p>
 <h2>연구 방법론</h2>
 <div class="cards">
 <div class="card"><div class="pic" style="background-image:url('/assets/img/subgroup.png')"></div><div class="body"><h3>서브그룹 식별</h3><p>Subgroup Identification</p></div></div>
